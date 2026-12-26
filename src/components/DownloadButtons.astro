@@ -19,16 +19,16 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, '');
   >
     <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(0,119,255,0.22),transparent_65%)]" aria-hidden="true"></div>
     <div class="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0077FF]/10 via-transparent to-[#0077FF]/5 opacity-0 transition-opacity duration-300 group-hover:opacity-100" aria-hidden="true"></div>
-    <div class="relative flex items-center justify-between gap-3 sm:gap-4">
-      <div class="flex items-center gap-3 sm:gap-3.5 min-w-0">
+    <div class="relative flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
+      <div class="flex items-start sm:items-center gap-3 sm:gap-3.5 min-w-0">
         <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#0077FF] text-white shadow-lg shadow-[#0077FF]/40 transition-transform duration-300 group-hover:scale-105">
           <RuStoreIcon class="h-6 w-6 text-white" />
         </div>
-        <div class="min-w-0">
+        <div class="min-w-0 flex-1">
           <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
             <span class="rounded-full border border-blue-400/40 bg-blue-500/20 px-2 py-0.5 text-[10px] font-bold text-blue-200">Рекомендуем</span>
-            <span class="text-[0.65rem] sm:text-[0.68rem] font-black uppercase tracking-[0.2em] text-blue-300">Android • RuStore</span>
-            <span class="rounded-full border border-blue-400/30 bg-blue-500/15 px-1.5 py-0.2 text-[9px] font-bold text-blue-200">Бесплатно</span>
+            <span class="text-[0.65rem] sm:text-[0.68rem] font-black uppercase tracking-[0.08em] sm:tracking-[0.2em] text-blue-300">Android • RuStore</span>
+            <span class="rounded-full border border-blue-400/30 bg-blue-500/15 px-1.5 py-0.5 text-[9px] font-bold text-blue-200">Бесплатно</span>
           </div>
           <div class="mt-1 text-sm sm:text-base font-black tracking-normal sm:tracking-wide text-white group-hover:text-blue-100 transition-colors leading-snug break-words">
             Читать в лучшем приложении «Свиток»
@@ -38,9 +38,9 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, '');
           </p>
         </div>
       </div>
-      <div class="shrink-0 flex items-center gap-1.5 rounded-full border border-blue-400/50 bg-[#0077FF]/20 px-3 py-1.5 text-xs font-bold text-blue-100 shadow-[0_0_15px_rgba(0,119,255,0.2)] transition-all duration-300 group-hover:border-[#0077FF] group-hover:bg-[#0077FF] group-hover:text-white">
-        <span class="hidden sm:inline">В RuStore</span>
-        <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+      <div class="shrink-0 flex w-full items-center justify-center gap-1.5 rounded-full border border-blue-400/50 bg-[#0077FF]/20 px-3 py-2.5 sm:w-auto sm:py-1.5 text-xs font-bold text-blue-100 shadow-[0_0_15px_rgba(0,119,255,0.2)] transition-all duration-300 group-hover:border-[#0077FF] group-hover:bg-[#0077FF] group-hover:text-white">
+        <span>В RuStore</span>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5 shrink-0 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
           <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
         </svg>
       </div>
